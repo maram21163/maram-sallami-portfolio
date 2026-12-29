@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maram Sallami, mécatronique et systèmes embarqués</title>
+<meta name="description" content="Portfolio de Maram Sallami, étudiante ingénieure en mécatronique, électronique et systèmes embarqués. Neuf projets avec vidéos et maquettes 3D, cinq stages, compétences.">
+<link rel="canonical" href="https://maram21163.github.io/maram-sallami-portfolio/">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://maram21163.github.io/maram-sallami-portfolio/">
+<meta property="og:title" content="Maram Sallami, mécatronique et systèmes embarqués"><meta property="og:description" content="Neuf projets avec vidéos et maquettes 3D : cartes électroniques, robots, IoT et supervision."><meta property="og:image" content="https://maram21163.github.io/maram-sallami-portfolio/media/partage.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffcb2e'/%3E%3Cpath d='M7 24V8h4l5 8 5-8h4v16h-4v-9l-5 8-5-8v9z' fill='%2310192b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bleu:#0f4fc4;--encre:#10192b;--doux:#505b6e;--gris:#f3f4f6;--trait:#dfe2e7;--rouge:#c4281b;--jaune:#ffcb2e;--rose:#ffd3c7;--menthe:#c6edd5;--ciel:#c5daff}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--encre);font:17px/1.58 "IBM Plex Sans","Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(42px,10.6vw,152px);line-height:.92;letter-spacing:-.05em}h2{font-size:clamp(32px,4.3vw,54px);max-width:19em}h3{font-size:23px;line-height:1.22;letter-spacing:-.012em}
+p{margin:0;max-width:64ch}a{color:var(--bleu);text-underline-offset:3px}ul,ol{margin:0;padding:0;list-style:none}
+.b{padding:clamp(56px,7.5vw,112px) max(20px,calc(50vw - 610px))}.g{background:var(--gris)}
+.lead{font-size:19px;color:var(--doux)}
+button,.bt{font:500 16px/1.2 "IBM Plex Sans","Segoe UI",Arial,sans-serif;min-height:44px;padding:11px 18px;border:1px solid #b9c0cb;border-radius:8px;background:#fff;color:var(--encre);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:background .15s,border-color .15s}
+button:hover:not(:disabled),.bt:hover{border-color:var(--encre);background:var(--gris)}button:disabled{opacity:.42;cursor:default}
+button[aria-pressed=true]{background:var(--encre);border-color:var(--encre);color:#fff}
+.fort{background:var(--bleu);border-color:var(--bleu);color:#fff}.fort:hover:not(:disabled){background:#0b3e9c;border-color:#0b3e9c}
+:focus-visible{outline:3px solid var(--bleu);outline-offset:3px}
+.rg{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--bleu);cursor:pointer}
+label span{display:flex;justify-content:space-between;gap:10px;font-size:16px;font-weight:500}output{font-variant-numeric:tabular-nums;font-weight:400;color:var(--doux)}
+.note{font-size:14px;color:var(--doux)}
+video,.cap{display:block;width:100%;height:auto;border-radius:12px;background:#e6e8ec;box-shadow:0 1px 2px #10192b14,0 14px 34px -14px #10192b38}
+figure{margin:0}figcaption{font-size:14px;color:var(--doux);margin-top:12px}
+
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--trait);display:flex;gap:6px 26px;align-items:center;padding:0 max(20px,calc(50vw - 610px));min-height:60px}
+nav b{margin-right:auto;font-size:18px;font-weight:600;white-space:nowrap}nav b a{font-weight:600!important;font-size:18px!important}#liens{display:flex;gap:26px}nav a{color:var(--encre);text-decoration:none;font-weight:500;font-size:16px;padding:12px 0}nav a:hover{color:var(--bleu)}nav a[aria-current]{text-decoration:underline 3px;text-underline-offset:9px}#menu{display:none}
+@media(max-width:860px){#menu{display:inline-flex;padding:8px 14px}#liens{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--trait);padding:8px 20px 16px;box-shadow:0 20px 30px -22px #10192b66}#liens.ouvert{display:grid;gap:0}#liens a{font-size:18px;padding:12px 0;border-top:1px solid var(--trait)}#liens a:first-child{border-top:0}}
+
+.v3{position:relative}.v3 canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab;border-radius:12px}
+.v3::before{content:"Chargement du modèle 3D…";position:absolute;inset:0;display:grid;place-items:center;color:var(--doux);font-size:15px}
+.v3.pret::before{content:none}.v3.sans3d::before{content:"Modèle 3D indisponible : connexion ou WebGL requis"}
+.sc{background:var(--c,var(--ciel));border-radius:20px}.v3 .note{margin:0}
+.rose{background:var(--rose)}.menthe{background:var(--menthe)}.bleu-f{background:var(--bleu);color:#fff}.rose .lead,.menthe .lead,.rose .note,.menthe .note,.rose .outils,.menthe .outils{color:#3a4356}.rose .faits li,.menthe .faits li{border-color:#10192b2e}
+
+.hero{background:var(--jaune);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);align-items:center;padding-left:max(20px,calc(50vw - 610px));overflow:hidden;position:relative;--mx:0;--my:0}
+.hero>*{position:relative;z-index:1}.hero h1{grid-column:1/-1;padding-top:34px;white-space:nowrap}.hero h1 span{display:inline-block}
+.intro{padding:20px 0 36px;display:grid;gap:18px}.hero .lead{color:#3b3a2c}
+.role{font-size:clamp(20px,2vw,25px);line-height:1.25;font-weight:600}.role,.dispo{text-wrap:balance}.dispo{padding-left:24px;position:relative;font-weight:600}.dispo::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:12px;border-radius:50%;background:#14803c}
+.hero .v3{height:min(66vh,600px);min-height:440px;margin:-40px 0 0 -30px}.hero .bt:not(.fort){border-color:var(--encre);background:transparent}
+.hero .forme{position:absolute;z-index:0;transition:transform .5s cubic-bezier(.2,.7,.2,1)}.rond{width:min(47vw,680px);aspect-ratio:1;border-radius:50%;background:#fff3c4;right:6vw;top:80px;transform:translate(calc(var(--mx)*-46px),calc(var(--my)*-34px))}.carre{width:min(23vw,330px);aspect-ratio:1;background:#ffb400;border-radius:26px;left:-7vw;bottom:-30px;transform:translate(calc(var(--mx)*60px),calc(var(--my)*44px)) rotate(14deg)}
+.barre{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;background:#fff;margin-left:calc(-1*max(20px,50vw - 610px));padding:13px max(20px,calc(50vw - 610px))}
+.barre p{font-size:16px}#choix{display:flex;gap:8px}#choix button{width:46px;height:46px;padding:0}#choix button.att{background:var(--encre)}
+#choix i{width:20px;height:20px}.rd{border-radius:50%}.ca{border-radius:3px}.rouge{background:#d3261a}.vert{background:#23893a}.bleu{background:#1d5fd6}
+.barre #c-pause{margin-left:auto}#l-info{flex:1 1 300px}#liaisons button{min-width:0}.cel{margin-top:48px}.cel .v3{aspect-ratio:2}.cel .rg{margin-top:16px;gap:12px 20px}
+@media(max-width:860px){.cel .v3{aspect-ratio:1.3}}
+@media(max-width:960px){.hero{grid-template-columns:minmax(0,1fr);padding-left:20px;padding-right:20px}.hero .v3{height:auto;aspect-ratio:1.35;min-height:0;margin:-24px -20px 0}.barre{margin:0 -20px;padding:14px 20px}.barre #c-pause{margin-left:0}.rond{width:92vw;right:-14vw;top:auto;bottom:90px}.carre{width:42vw;left:-16vw;bottom:80px}}
+/* tapis roulant des outils */
+.tapis{background:#1d2025;overflow:hidden;border-block:7px solid #b9bec6;padding:14px 0}.tapis>div{display:flex;width:max-content;animation:tapis 46s linear infinite}.tapis:hover>div,.pause .tapis>div,.pauset .etapes::after{animation-play-state:paused}
+.tapis ul{display:flex;flex:none;background:repeating-linear-gradient(90deg,#fff2 0 2px,transparent 2px 96px)}.tapis li{margin-right:46px;padding:9px 22px;color:#fff;font-weight:600;font-size:18px;white-space:nowrap}.tapis .rd{border-radius:99px}.tapis .ca{border-radius:7px}
+@keyframes tapis{to{transform:translateX(-50%)}}
+
+.apropos .lead{max-width:40em}.fiche{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 48px;padding-block:34px}.fiche dt{color:var(--doux);font-size:15px}.fiche dd{margin:2px 0 0;font-size:19px;font-weight:500;line-height:1.35}@media(max-width:760px){.fiche{grid-template-columns:minmax(0,1fr)}}.apropos .fiche{padding-block:34px 0}
+.tete{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:end;margin-bottom:26px}
+.f-meca,.f-emb,.f-auto{display:inline-block;width:15px;height:15px;flex:none;background:#1d5fd6;border-radius:3px}.f-emb{background:#d3261a;border-radius:50%}.f-auto{background:#1f8a4c;clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:0}#filtres button{gap:9px}
+/* cartes de projets */
+#experiences{scroll-margin-top:44px}#cartes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}@media(max-width:1020px){#cartes{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){#cartes{grid-template-columns:minmax(0,1fr)}}
+.carte{position:relative;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;box-shadow:0 1px 2px #10192b14;transition:transform .3s cubic-bezier(.2,.9,.3,1.2),box-shadow .3s}
+.carte:hover,.carte:focus-within{transform:translateY(-6px);box-shadow:0 1px 2px #10192b14,0 22px 40px -20px #10192b59}
+.vue{position:relative;aspect-ratio:16/10;background:var(--c);overflow:hidden}.vue>img,.vue>video,.vue>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0;box-shadow:none;transition:opacity .35s,transform .6s cubic-bezier(.2,.7,.2,1)}.vue>video,.vue>canvas{opacity:0;background:var(--c)}.carte:hover .vue>img{transform:scale(1.05)}.carte.vif .vue>video,.carte.vif .vue>canvas{opacity:1}
+.duree{position:absolute;left:12px;top:12px;background:#fff;color:var(--encre);font-size:14px;font-weight:600;line-height:1;padding:8px 12px 8px 28px;border-radius:99px}.duree::before{content:"";position:absolute;left:12px;top:50%;margin-top:-5px;border:solid transparent;border-width:5px 0 5px 9px;border-left-color:var(--bleu)}
+.corps{padding:20px 22px 22px;display:grid;gap:8px;grid-template-rows:auto 1fr auto;flex:1}.corps h3{display:flex;justify-content:space-between;gap:14px;align-items:start}.corps h3 button{all:unset;cursor:pointer}.corps h3 button:hover:not(:disabled){background:none;transform:none}.corps h3 button::after{content:"";position:absolute;inset:0;z-index:1;border-radius:18px}.corps h3 button:focus-visible::after{outline:3px solid var(--bleu);outline-offset:-3px}.corps h3 em{display:flex;gap:6px;padding-top:7px}
+/* fiche d'un projet */
+body:has(dialog[open]){overflow:hidden}
+#fiche{width:min(1080px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border:0;border-radius:22px;background:#fff;color:var(--encre);overflow:auto;overscroll-behavior:contain}#fiche::backdrop{background:#10192bb3}
+.f-haut{position:sticky;top:0;z-index:2;background:#fff;display:flex;gap:10px;align-items:center;padding:14px 22px;border-bottom:1px solid var(--trait)}.f-haut p{margin-right:auto;color:var(--doux);font-size:15.5px;line-height:1.35}.f-haut button{padding:10px 14px}
+#f-ecran{background:var(--c);display:grid;place-items:center;height:min(56vh,560px)}#f-ecran>*{height:100%;width:100%;min-height:0}#f-ecran video,#f-ecran img{display:block;width:100%;height:100%;object-fit:contain;border-radius:0;box-shadow:none;background:transparent}
+.f-corps{padding:20px 28px 30px;display:grid;gap:22px}.f-corps h2{font-size:clamp(28px,3.6vw,42px)}#f-min{display:flex;flex-wrap:wrap;gap:10px}#f-min:empty{display:none}.apropos .etapes{margin-bottom:10px}#f-min button{padding:0;width:96px;height:60px;overflow:hidden;border:2px solid var(--trait);background:#fff}#f-min img{width:100%;height:100%;object-fit:cover}#f-min button[aria-pressed=true]{border-color:var(--bleu)}
+.f-deux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:26px 48px}.f-deux h3{font-size:19px;margin-bottom:8px}.f-deux .faits li{padding:9px 0}.etiq{display:flex;flex-wrap:wrap;gap:8px}.etiq li{background:var(--gris);border-radius:8px;padding:6px 11px;font-size:15px;font-weight:500}@media(max-width:760px){.f-deux{grid-template-columns:minmax(0,1fr)}.f-corps{padding:18px 18px 26px}.f-haut{padding:10px 14px 12px;gap:8px;flex-wrap:wrap}.f-haut p{flex:1 0 100%}.f-haut button{flex:1}#f-ecran{height:auto;aspect-ratio:16/10}}
+@media(prefers-reduced-motion:no-preference){#fiche[open]{animation:ouvre .32s cubic-bezier(.2,.9,.3,1)}@keyframes ouvre{from{transform:translateY(26px) scale(.98)}}}
+
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(28px,5vw,72px);align-items:start}
+.duo.c{align-items:center}@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
+.txt{display:grid;gap:18px;align-content:start}
+.faits li{padding:12px 0;border-top:1px solid var(--trait)}.faits li:last-child{border-bottom:1px solid var(--trait)}
+.outils{font-size:15.5px;color:var(--doux)}.outils b{color:var(--encre);font-weight:600}
+.etapes{position:relative;overflow-x:clip;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px;border-top:2px solid var(--encre)}
+.etapes li{padding:20px 24px 0 0;font-size:16px;color:var(--doux);position:relative}.etapes li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bleu);box-shadow:0 0 0 4px #fff}.etapes::after{content:"";position:absolute;left:0;top:-13px;width:100%;height:24px;background:radial-gradient(circle at 12px 12px,#d3261a 11px,transparent 12px) no-repeat;animation:piece 7s cubic-bezier(.45,0,.55,1) infinite}@keyframes piece{0%{transform:none}85%,100%{transform:translateX(calc(100% - 24px))}}.etapes b{display:block;font-size:19px;font-weight:600;margin-bottom:3px;color:var(--encre)}
+@media(min-width:761px){.etapes.cinq{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:760px){.etapes::after{display:none}.etapes{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--encre);margin-left:6px}.etapes li{padding:0 0 22px 24px}.etapes li::before{top:7px;left:-7px}}
+
+.ped .v3{aspect-ratio:.98;margin:0 -20px}.regl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 28px}
+.pan{display:grid;gap:18px;padding:26px;background:#fff;border-radius:12px;box-shadow:0 1px 2px #10192b14,0 14px 34px -18px #10192b38}
+#onde{display:block;width:100%;height:110px;border-radius:8px;background:var(--gris)}
+.leg{display:flex;gap:20px;font-size:14px;margin-top:8px;color:var(--doux)}.leg i{display:inline-block;width:20px;height:3px;vertical-align:middle;margin-right:7px;background:var(--bleu)}.leg i.s{background:#a9b1be}
+
+#mes .v3{aspect-ratio:1.22}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px}.kp div{font-size:14px;color:var(--doux);line-height:1.35}.kp b{display:block;font-size:29px;font-weight:600;line-height:1.2;color:var(--encre);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}@media(max-width:480px){.kp{gap:14px 10px}.kp b{font-size:21px}.pan{padding:18px}}
+.jauge{height:10px;border-radius:5px;background:var(--rouge);overflow:hidden}.jauge i{display:block;height:100%;background:#23893a;border-right:2px solid #fff}
+pre{margin:0;background:var(--gris);border-radius:8px;padding:14px 16px;font:500 14px/1.5 "IBM Plex Mono",Consolas,monospace;height:178px;overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere}
+.al{color:var(--rouge);font-weight:600;font-size:15px}#arrets button,#defaut{font-size:15px;padding:9px 13px}
+
+.pj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px 44px;margin-top:48px}@media(max-width:860px){.pj{grid-template-columns:minmax(0,1fr)}}
+.pj article{display:grid;gap:14px;align-content:start;scroll-margin-top:76px}.pj .v3{aspect-ratio:1.36}
+
+.bleu-f .lead,.bleu-f .note{color:#dbe6ff}.bleu-f .v3{aspect-ratio:1.12}.bleu-f .v3::before{color:#fff}
+.flux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:32px}.flux button{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;width:100%;height:100%;text-align:left;background:#ffffff14;border:2px solid transparent;border-radius:14px;color:#fff;padding:16px 18px;font-weight:400;line-height:1.4;overflow-wrap:break-word}.flux button:hover:not(:disabled){background:#ffffff26;border-color:#fff}
+.flux b{display:block;font-size:clamp(38px,4.6vw,60px);font-weight:700;line-height:1;letter-spacing:-.035em;margin-bottom:8px;white-space:nowrap}.flux button[aria-pressed=true]{background:var(--jaune);border-color:var(--jaune);color:var(--encre)}.bleu-f :focus-visible{outline-color:#fff}
+
+.frise{margin:44px 0 52px;position:relative;padding-top:30px;height:184px;font-size:14px;line-height:1.25}.frise>*{position:absolute}
+.frise .an{top:0;bottom:0;border-left:1px solid var(--trait);padding-left:7px;color:var(--doux)}
+.frise .f{top:36px;height:58px;border-radius:6px;background:var(--encre);color:#fff;padding:10px 12px;overflow:hidden}.frise .f b,.frise .s b{display:block;font-weight:600}
+.frise .f.v{background:#fff;color:var(--bleu);border:2px dashed var(--bleu);padding:8px 6px}.frise .p{top:112px;height:16px;border-radius:4px;background:var(--bleu)}.frise .s{top:136px;width:15%;color:var(--doux)}.frise .s b{color:var(--encre)}
+@media(max-width:900px){.frise{display:none}.frise+div{margin-top:32px}}
+.st{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:4px 36px;padding:26px 0;border-top:1px solid var(--trait)}.st>p:first-child{font-weight:500;color:var(--doux)}.st>div{display:grid;gap:7px}@media(max-width:640px){.st{grid-template-columns:minmax(0,1fr)}}
+.ent{color:var(--doux)}
+.buz{border:1px solid var(--trait);border-radius:12px;overflow:hidden;margin:14px 0 0}.buz .v3{aspect-ratio:2.1;border-radius:0}.buz>.rg{padding:14px 18px;background:#fff}#b-etat{font-weight:500;flex:1 1 230px}
+.fo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px;margin-top:32px}@media(max-width:860px){.fo{grid-template-columns:minmax(0,1fr)}}.fo li{border-top:2px solid var(--encre);padding-top:16px;display:grid;gap:5px;align-content:start}
+
+.cp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:44px}@media(max-width:960px){.cp{grid-template-columns:minmax(0,1fr)}}
+.cp>div{display:grid;gap:18px;grid-template-rows:auto 1fr auto;background:var(--ciel);border-radius:20px;padding:28px}.cp>.d-emb{background:var(--rose)}.cp>.d-auto{background:var(--menthe)}.cp h3{font-size:27px;letter-spacing:-.02em}.cp h3::before{content:"";display:block;width:44px;height:44px;background:#1d5fd6;border-radius:8px;margin-bottom:18px}.cp>.d-emb h3::before{background:#d3261a;border-radius:50%}.cp>.d-auto h3::before{background:#1f8a4c;border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}.cp a{color:inherit}
+.cp dl{margin:0;display:grid;gap:13px;align-content:start}.cp dt{font-weight:600}.cp dd{margin:0;color:#3a4356;font-size:16px}
+.preuve{font-size:16px;padding-top:16px;border-top:1px solid #10192b2e}
+
+#contact{background:var(--jaune);display:grid;gap:22px;position:relative;overflow:hidden}#contact>*{position:relative}#contact h2{font-size:clamp(38px,7vw,92px);letter-spacing:-.045em}#contact a:not(.bt){color:var(--encre)}#contact .lead{color:#3b3a2c}.mail{font-size:clamp(20px,3.4vw,40px);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}#contact .bt,#contact button{border-color:var(--encre)}
+.pj figure{margin-top:6px}.pj figure video{aspect-ratio:16/9;object-fit:cover}
+#contact::before{content:"";position:absolute;width:min(44vw,560px);aspect-ratio:1;border-radius:50%;background:#ffb400;right:-8vw;bottom:-34%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.v3,video,.barre,nav{display:none}}
+/* mouvement : rien n'est caché, les éléments glissent seulement vers leur place */
+@media(prefers-reduced-motion:no-preference){
+.hero h1 span{animation:pose .9s cubic-bezier(.2,.9,.25,1.15) both}.hero h1 span+span{animation-delay:.12s}@keyframes pose{from{transform:translateY(-22px) rotate(-3deg)}}
+.bt,button{transition:background .15s,border-color .15s,transform .2s cubic-bezier(.3,1.6,.5,1)}.bt:hover,button:hover:not(:disabled){transform:translateY(-3px)}.bt:active,button:active:not(:disabled){transform:scale(.96)}.flux button:hover:not(:disabled){transform:none}
+@supports(animation-timeline:view()){
+main h2,.pj .v3,.pan,figure,.cp>div,.buz,.fo li,.vue,.flux li{animation:monte linear both;animation-timeline:view();animation-range:entry 0% cover 20%}@keyframes monte{from{transform:translateY(70px) scale(.94)}}
+.cp>div:nth-child(2),.fo li:nth-child(2),.flux li:nth-child(even){animation-range:entry 10% cover 23%}.cp>div:nth-child(3),.fo li:nth-child(3){animation-range:entry 20% cover 26%}
+.frise .p,.frise .f{animation:trace linear both;animation-timeline:view();animation-range:entry 0% cover 34%}@keyframes trace{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+#contact::before{animation:roule linear both;animation-timeline:view();animation-range:entry 0% entry 85%}@keyframes roule{from{transform:translateX(-50vw)}}
+nav::after{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:var(--bleu);transform-origin:0 0;animation:avance linear both;animation-timeline:scroll(root)}@keyframes avance{from{transform:scaleX(0)}}}}
+@media(prefers-reduced-motion:reduce){.tapis>div,.etapes::after{animation:none!important}.tapis{overflow-x:auto}.etapes::after{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Navigation principale"><b><a href="#haut">Maram Sallami</a></b><button type="button" id="menu" aria-expanded="false" aria-controls="liens">Menu</button><div id="liens"><a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#formation">Formation</a><a href="#experiences">Expériences</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero" id="haut">
+ <i class="forme rond"></i><i class="forme carre"></i>
+ <h1><span>Maram</span> <span>Sallami</span></h1>
+ <div class="intro">
+  <p class="role">Étudiante ingénieure en mécatronique, électronique et systèmes embarqués</p>
+  <p class="lead">Une carte, des capteurs, un programme : j'aime suivre un système depuis son circuit imprimé jusqu'aux essais.</p>
+  <p class="dispo">Disponible pour un stage de fin d'études de 6 mois à partir de février 2027</p>
+  <div class="rg"><a class="bt fort" href="#projets">Voir les projets</a><a class="bt" href="https://www.linkedin.com/in/maram-sallami-607785289" target="_blank" rel="noopener">LinkedIn</a><a class="bt" href="https://github.com/maram21163" target="_blank" rel="noopener">GitHub</a></div>
+ </div>
+ <div class="v3" data-s="carte"><canvas tabindex="0" role="img" aria-label="Illustration 3D de la carte de la pédale : Teensy 4.1, Audio Shield, ESP32-C3, cinq potentiomètres et leurs liaisons."></canvas></div>
+ <div class="barre"><div class="rg" id="liaisons" role="group" aria-label="Suivre une liaison de la carte"><button type="button" data-l="i2s" aria-pressed="true">Son, I²S</button><button type="button" data-l="i2c" aria-pressed="false">Codec, I²C</button><button type="button" data-l="adc" aria-pressed="false">Réglages, analogique</button><button type="button" data-l="uart" aria-pressed="false">Wi-Fi, UART</button></div><button type="button" id="c-eclate" aria-pressed="false">Vue éclatée</button><button type="button" id="c-pause">Mettre en pause</button><p id="l-info" role="status"></p><p class="note">Illustration 3D : la disposition diffère du PCB réel.</p></div>
+</header>
+<div class="tapis"><div><ul aria-label="Outils utilisés"><li class="ca rouge">Altium Designer</li><li class="rd bleu">STM32</li><li class="ca vert">C++</li><li class="rd rouge">FPGA</li><li class="ca bleu">VHDL</li><li class="rd vert">ESP32</li><li class="ca rouge">Proteus</li><li class="rd bleu">Teensy 4.1</li><li class="ca vert">PSIM</li><li class="rd rouge">Python</li><li class="ca bleu">Quartus</li><li class="rd vert">SolidWorks</li></ul><ul aria-hidden="true"><li class="ca rouge">Altium Designer</li><li class="rd bleu">STM32</li><li class="ca vert">C++</li><li class="rd rouge">FPGA</li><li class="ca bleu">VHDL</li><li class="rd vert">ESP32</li><li class="ca rouge">Proteus</li><li class="rd bleu">Teensy 4.1</li><li class="ca vert">PSIM</li><li class="rd rouge">Python</li><li class="ca bleu">Quartus</li><li class="rd vert">SolidWorks</li></ul></div></div>
+
+<main>
+<section class="b apropos" id="apropos">
+ <h2>À propos</h2>
+ <p class="lead" style="margin-top:18px">J'ai commencé par la mécanique, avec une licence en conception et fabrication à l'ISET de Nabeul. J'ai poursuivi en cycle ingénieur mécatronique à l'ESPRIT, puis à l'ESEO de Dijon en industrie 4.0. Je peux donc suivre un système entier : la pièce, la carte, le programme et l'écran de suivi.</p>
+ <dl class="fiche"><div><dt>Formation</dt><dd>ESEO Dijon et ESPRIT, cycle ingénieur</dd></div><div><dt>Expérience</dt><dd>Cinq stages, dont un en systèmes embarqués</dd></div><div><dt>Recherche</dt><dd>Stage de fin d'études de 6 mois, à partir de février 2027</dd></div></dl>
+ <ol class="etapes cinq"><li><b>Mesurer</b>Quatre capteurs lus en I²C, en SPI et en analogique sur ma <a href="#telemetrie">station de télémétrie</a>.</li><li><b>Concevoir la carte</b>Circuit imprimé de la <a href="#pedale">pédale</a> réalisé en équipe, électronique du <a href="#buzzer">Buzzer Game</a>.</li><li><b>Programmer</b>Six traitements audio à 44,1 kHz en C++ sur Teensy, puis ESP32, STM32 et Arduino.</li><li><b>Communiquer</b>Wi-Fi, Bluetooth, UART et liaison série entre la carte, le téléphone et le serveur.</li><li><b>Superviser</b>Tableaux de bord web et <a href="#mes">MES</a> qui calcule MTTR, MTBF et disponibilité.</li></ol>
+</section>
+
+<section class="b" id="competences" style="padding-top:0">
+ <h2>Compétences : l'électronique d'abord, le logiciel et la mécanique en appui</h2>
+ <div class="cp">
+  <div class="d-emb"><h3>Électronique et systèmes embarqués</h3><dl><div><dt>Conception de cartes</dt><dd>Altium Designer, Proteus, PSIM, réalisation de PCB, câblage</dd></div><div><dt>Microcontrôleurs et FPGA</dt><dd>STM32, ESP32, Teensy 4.1, Arduino, FPGA sous Quartus</dd></div><div><dt>Interfaces</dt><dd>I²C, SPI, UART, I²S, CAN, Bluetooth, Wi-Fi</dd></div><div><dt>Langages</dt><dd>C, C++, VHDL, Python, MATLAB</dd></div></dl><p class="preuve">Mis en pratique : <a href="#pedale">pédale d'effets</a>, <a href="#telemetrie">télémétrie</a>, <a href="#buzzer">Buzzer Game</a></p></div>
+  <div><h3>Mécatronique et robotique</h3><dl><div><dt>Conception</dt><dd>SolidWorks, assemblages, dimensionnement, plans de fabrication, code G</dd></div><div><dt>Robotique</dt><dd>Niryo Ned2, PyNiryo, vision, servomoteurs, contrôleurs de vol</dd></div><div><dt>Méthodes</dt><dd>AMDEC, Ishikawa, QQOQCP, analyse fonctionnelle</dd></div></dl><p class="preuve">Mis en pratique : <a href="#tri">tri par cobots</a>, <a href="#perceuse">perceuse robotique</a></p></div>
+  <div class="d-auto"><h3>Automatisme et supervision</h3><dl><div><dt>Automates</dt><dd>TIA Portal, GRAFCET, Ladder, Factory IO</dd></div><div><dt>Supervision</dt><dd>MES sous WINDEV, HFSQL, tableaux de bord web</dd></div><div><dt>Données</dt><dd>Analyse exploratoire, Random Forest, XGBoost, GridSearch</dd></div></dl><p class="preuve">Mis en pratique : <a href="#mes">MES</a>, <a href="#entrepot">entrepôt automatisé</a>, <a href="#maintenance">maintenance prédictive</a></p></div>
+ </div>
+</section>
+<section class="b g" id="projets">
+ <div class="tete"><div><h2>Projets : neuf systèmes, de la carte au tableau de bord</h2><p class="lead" style="margin-top:12px">Ouvrez une carte pour voir la vidéo ou les images, l'objectif et les technologies.</p></div>
+ <div class="rg" id="filtres" role="group" aria-label="Filtrer les projets par domaine"><button type="button" data-f="tous" aria-pressed="true">Tous</button><button type="button" data-f="meca" aria-pressed="false"><i class="f-meca"></i>Mécatronique</button><button type="button" data-f="emb" aria-pressed="false"><i class="f-emb"></i>Embarqué</button><button type="button" data-f="auto" aria-pressed="false"><i class="f-auto"></i>Industrie 4.0</button></div></div>
+ <p class="note" id="combien" role="status" style="margin-bottom:14px">9 projets</p>
+ <ul id="cartes"></ul>
+</section>
+
+<section class="b rose ped" id="pedale">
+ <div class="duo c">
+  <div class="v3" data-s="pedale"><canvas tabindex="0" role="img" aria-label="Modèle 3D de la pédale d'effets avec cinq potentiomètres, un écran, trois voyants et deux boutons au pied."></canvas></div>
+  <div class="txt">
+   <h2>Une pédale d'effets, du circuit imprimé au son</h2>
+   <p class="lead">Une carte Teensy 4.1 traite le son en temps réel à 44,1 kHz. Tournez les boutons, puis écoutez : la page applique les équations de mon programme.</p>
+   <div class="pan"><div class="regl" id="regl"></div>
+   <div class="rg"><button type="button" id="jouer">Jouer la basse</button><button type="button" id="sq" aria-pressed="false">Sous-quantification 8 bits</button></div>
+   <div><canvas id="onde" role="img" aria-label="Forme d'onde du son avant et après les effets"></canvas><div class="leg"><span><i class="s"></i>Son direct</span><span><i></i>Après les effets</span></div></div></div>
+  </div>
+ </div>
+ <div class="duo" style="margin-top:44px">
+  <ul class="faits">
+   <li><b>Circuit imprimé (PCB)</b> de la carte de la pédale, réalisé en équipe.</li>
+   <li>Six traitements codés en C++ : porte de bruit, sous-quantification, saturation, écho, delay et réverbération.</li>
+   <li>Égaliseur quatre bandes (60, 200, 600 et 1 500 Hz), réglable de −12 à +12 dB.</li>
+  </ul>
+  <ul class="faits">
+   <li>Écran, potentiomètres et voyant tricolore qui indique combien d'effets sont actifs.</li>
+   <li>Application mobile pour régler la pédale par Wi-Fi, grâce à un ESP32-C3 relié à la Teensy en UART.</li>
+   <li id="essais"><b>Essais</b> : lecture de chaque potentiomètre, signal de test à 440 Hz, puis enregistrement du son traité sur PC par USB.</li>
+  </ul>
+ </div>
+ <p class="outils" style="margin-top:22px"><b>Outils :</b> Teensy 4.1, Audio Shield SGTL5000, ESP32-C3, C++, JavaScript. Projet en cours à l'ESEO. Le boîtier 3D est une illustration et la basse est synthétisée.</p>
+</section>
+
+<section class="b menthe" id="telemetrie">
+ <div class="txt" style="margin-bottom:36px"><h2>Une station qui mesure, transmet et affiche en direct</h2>
+ <p class="lead">Quatre capteurs relèvent la température, l'humidité, la pression, la lumière et la qualité de l'air. L'ESP32 les lit et envoie les valeurs en Wi-Fi à un serveur Python.</p></div>
+ <div class="duo c"><div class="v3" style="aspect-ratio:1.36" data-s="telemetrie"><canvas tabindex="0" role="img" aria-label="Modèle 3D d'une carte ESP32 reliée à quatre capteurs."></canvas></div>
+ <figure><img class="cap" src="media/telemetrie.jpg" width="1200" height="825" loading="lazy" alt="Tableau de bord de la station : cinq jauges et un graphique d'ensemble"><figcaption>Le tableau de bord que j'ai développé, ici avec des données simulées.</figcaption></figure></div>
+ <ul class="faits" style="margin-top:36px"><li>Trois types d'interface sur la même carte : I²C, SPI et entrée analogique.</li><li>Programme d'acquisition en C++ sur l'ESP32, serveur Python et tableau de bord web en temps réel.</li></ul>
+ <p class="outils" style="margin-top:22px"><b>Outils :</b> ESP32, C++, Python (Flask), JavaScript, Git</p>
+</section>
+
+<section class="b" id="autres">
+ <h2>Cartes embarquées en mouvement : un drone et une perceuse</h2>
+ <div class="pj">
+  <article id="drone"><div class="v3 sc" style="--c:var(--ciel)" data-s="drone"><canvas tabindex="0" role="img" aria-label="Modèle 3D d'un drone quadrirotor avec caméra et GPS."></canvas></div>
+   <div class="rg"><button type="button" id="vol">Atterrir</button></div>
+   <h3>Drone de reconnaissance faciale avec suivi GPS</h3><p>Un quadrirotor à moteurs brushless, équipé d'une carte ESP32-S3 avec caméra et d'un module GPS. J'ai réglé le contrôleur de vol sous Cleanflight. Un site web affiche la vidéo en direct, la reconnaissance faciale et la position du drone.</p><p class="outils"><b>Outils :</b> Cleanflight, Arduino IDE, VS Code</p><figure><video controls muted playsinline preload="none" poster="media/drone.jpg" src="media/drone.mp4" aria-label="Vidéo du drone"></video><figcaption>Extraits de la vidéo de l'équipe SkyWatch. Le scénario de surveillance est une mise en scène.</figcaption></figure></article>
+  <article id="perceuse"><div class="v3 sc" style="--c:var(--jaune)" data-s="perceuse"><canvas tabindex="0" role="img" aria-label="Modèle 3D de la mini perceuse robotique, un bras articulé qui perce une plaque."></canvas></div>
+   <div class="rg"><button type="button" id="percer" disabled>Percer trois trous</button><button type="button" id="eclate" aria-pressed="false">Vue éclatée</button></div>
+   <h3>Mini perceuse robotique commandée par Bluetooth</h3><p>Un bras articulé qui porte une perceuse et se pilote à distance. Projet d'équipe à l'ESPRIT, en 2025 : modélisation et assemblage 3D, programmation Arduino des servomoteurs, du perçage et de la liaison Bluetooth.</p><p class="note">Le socle, le plateau, les bras et le support affichés sont les fichiers d'impression 3D du projet.</p><p class="outils"><b>Outils :</b> SolidWorks, Arduino, Proteus</p><figure><video controls muted playsinline preload="none" poster="media/perceuse.jpg" src="media/perceuse.mp4" aria-label="Vidéo de la perceuse robotique"></video><figcaption>Extraits de la vidéo de l'équipe MechaDrill : essais, commande par téléphone, impression 3D.</figcaption></figure></article>
+ </div>
+</section>
+
+<section class="b menthe" style="background:var(--ciel)" id="mes">
+ <div class="txt" style="margin-bottom:36px">
+  <h2>Un MES pour suivre la production en direct</h2>
+  <p class="lead">Une carte Arduino envoie les mesures de l'atelier à une application WINDEV, qui les enregistre et calcule les indicateurs de maintenance. Provoquez un défaut ou un arrêt pour voir les chiffres réagir.</p>
+ </div>
+ <div class="duo">
+  <div class="txt">
+   <div class="v3" data-s="mes"><canvas tabindex="0" role="img" aria-label="Modèle 3D d'une ligne de production : trémie, presse, contrôle qualité et deux bacs, avec une colonne lumineuse."></canvas></div>
+  </div>
+  <div class="txt">
+   <div class="pan">
+    <div class="kp"><div><b id="k-ok"></b>pièces conformes</div><div><b id="k-nc"></b>non conformes</div><div><b id="k-q"></b>taux de qualité</div></div>
+    <div class="jauge"><i id="b-ok"></i></div>
+    <div class="kp"><div><b id="k-r"></b>MTTR, durée moyenne d'un arrêt</div><div><b id="k-b"></b>MTBF, temps moyen entre arrêts</div><div><b id="k-d"></b>disponibilité, <span id="k-n"></span> arrêts</div></div>
+    <div><p class="note" style="margin-bottom:6px">Messages reçus par la liaison série</p><pre id="trace"></pre></div>
+   </div>
+  </div>
+ </div>
+ <div class="duo" style="margin-top:22px">
+  <div class="txt" style="gap:10px">
+   <p class="note">Agir sur la ligne : signaler un défaut, ou déclarer un arrêt puis y mettre fin.</p>
+   <div class="rg"><button type="button" id="defaut">Pièce non conforme</button><div class="rg" id="arrets"></div></div>
+   <p class="note">Simulation dans la page, avec des valeurs de départ fictives. Les messages gardent le format de mon programme Arduino.</p>
+  </div>
+  <div>
+   <div class="regl"><label for="m-temp"><span>Température<output id="o-temp"></output></span><input type="range" id="m-temp" min="20" max="150" value="54"></label><label for="m-mat"><span>Matière première<output id="o-mat"></output></span><input type="range" id="m-mat" min="0" max="100" value="78"></label></div>
+   <p class="al" id="alerte" hidden>Alerte : température supérieure à 70 °C</p><p class="al" id="vide" hidden>Ligne arrêtée : plus de matière première</p>
+  </div>
+ </div>
+ <div class="duo c" style="margin-top:52px">
+  <figure><video controls muted playsinline preload="none" poster="media/mes.jpg" src="media/mes.mp4" aria-label="Vidéo de démonstration de l'application MES"></video><figcaption>L'application d'origine sous WINDEV, reliée à la carte simulée dans Proteus.</figcaption></figure>
+  <div class="txt">
+   <ul class="faits">
+    <li>Suivi des pièces conformes et non conformes, de la matière consommée et des températures supérieures à 70 °C.</li>
+    <li>Arrêts chronométrés par cause : alimentation, pression ou opérateur.</li>
+    <li>MTTR, MTBF, disponibilité, maintenabilité et fiabilité calculés et tracés dans le temps.</li>
+    <li>Historique conservé dans une base HFSQL, avec recherche par date.</li>
+   </ul>
+   <p class="outils"><b>Outils :</b> WINDEV 28, WLangage, HFSQL, Arduino, Proteus</p>
+  </div>
+ </div>
+</section>
+
+<section class="b" id="tri">
+ <div class="duo">
+  <div class="txt">
+   <h2>Tri de pièces par forme et couleur avec deux cobots</h2>
+   <p class="lead">Projet de robotique réalisé à l'ESEO en 2026 : deux bras Niryo Ned2 et un convoyeur rangent des pièces sans intervention humaine.</p>
+   <ul class="faits">
+    <li>Programme Python qui repère chaque pièce par la caméra, la saisit et choisit sa case selon la forme et la couleur.</li>
+    <li>Arrêt automatique quand deux passages complets ne trouvent plus de pièce connue.</li>
+    <li>Boîte de rangement et pièces de 40 mm dessinées sous SolidWorks.</li>
+   </ul>
+   <p class="outils"><b>Outils :</b> Python (PyNiryo), Niryo Studio, Vision Set, SolidWorks</p>
+  </div>
+  <figure><video controls muted playsinline preload="none" poster="media/robot.jpg" src="media/robot.mp4" aria-label="Vidéo de la cellule de tri réelle"></video><figcaption>La cellule réelle en fonctionnement. Dans la scène 3D plus bas, la boîte et les pièces viennent de mes fichiers SolidWorks ; les robots sont redessinés.</figcaption></figure>
+ </div>
+ <div class="cel"><div class="v3 sc" data-s="cellule"><canvas tabindex="0" role="img" aria-label="Modèle 3D de la cellule de tri : un premier robot Niryo Ned2 prend une pièce, la pose sur le convoyeur, un second robot la range dans la boîte."></canvas></div><div class="rg"><p>Choisissez la prochaine pièce à trier :</p><div class="rg" id="choix"></div><p>Pièces triées : <b id="tries">0 sur 6</b></p><button type="button" id="pause">Mettre en pause</button></div></div>
+ <ol class="etapes"><li><b>Vision</b>La caméra cherche une forme et une couleur dans la zone de travail.</li><li><b>Prise</b>Le premier robot saisit la pièce et la pose sur le tapis.</li><li><b>Transport</b>Le convoyeur l'amène devant le second robot.</li><li><b>Rangement</b>Le second robot la dépose dans la case qui lui correspond.</li></ol>
+</section>
+
+<section class="b g" id="entrepot">
+ <div class="duo c"><div><div class="v3 sc" style="aspect-ratio:1.36;--c:var(--rose)" data-s="entrepot"><canvas tabindex="0" role="img" aria-label="Modèle 3D d'un entrepôt automatisé avec un transstockeur qui range des colis."></canvas></div></div>
+ <div class="txt"><h2>Un entrepôt automatisé, du GRAFCET à la simulation</h2><p class="lead">Un transstockeur range et déstocke des colis dans un rayonnage. J'ai établi le GRAFCET, programmé l'automate sous TIA Portal et validé le cycle dans Factory IO.</p>
+ <div class="rg"><button type="button" id="entrer">Stocker un colis</button><button type="button" id="sortir">Sortir un colis</button></div><p class="note" id="stock" style="min-height:3.1em"></p><p class="outils"><b>Outils :</b> TIA Portal, GRAFCET, Factory IO</p></div></div>
+</section>
+
+<section class="b bleu-f" id="maintenance">
+ <div class="duo c"><div>
+ <h2>Prédire la panne d'un capteur 48 heures à l'avance</h2>
+ <p class="lead" style="margin-top:16px">Projet de machine learning à l'ESPRIT, en Python : du nettoyage des données à la comparaison des modèles.</p>
+ <ol class="flux" id="flux"><li><button type="button" aria-pressed="false"><b>500</b>relevés de capteurs industriels, décrits par 27 variables</button></li><li><button type="button" aria-pressed="false"><b>200</b>relevés complets gardés après l'analyse et le nettoyage</button></li><li><button type="button" aria-pressed="false"><b>4</b>modèles comparés : régression logistique, Random Forest, XGBoost et réseau de neurones</button></li><li><button type="button" aria-pressed="false"><b>20 %</b>des données réservées au test, réglages optimisés par GridSearch</button></li></ol>
+ </div>
+ <div><div class="v3" data-s="maintenance"><canvas tabindex="0" role="img" aria-label="Grille 3D de 500 cubes, un par relevé : 200 restent après le nettoyage, dont 40 servent au test."></canvas></div><p class="note">Un cube par relevé. Leur hauteur et leur place sont illustratives.</p></div></div>
+</section>
+
+<section class="b" id="formation">
+ <h2>Formation</h2>
+ <div class="frise" aria-hidden="true"><span class="an" style="left:5.56%">2022</span><span class="an" style="left:22.22%">2023</span><span class="an" style="left:38.89%">2024</span><span class="an" style="left:55.56%">2025</span><span class="an" style="left:72.22%">2026</span><span class="an" style="left:88.89%">2027</span><div class="f" style="left:0.0%;width:46.82%"><b>ISET de Nabeul</b>Licence, conception et fabrication mécanique</div><div class="f" style="left:50.0%;width:30.16%"><b>ESPRIT</b>Cycle ingénieur, mécatronique</div><div class="f" style="left:83.33%;width:6.54%"><b>ESEO</b></div><div class="f v" style="left:90.28%;width:7.93%"><b>Stage</b>recherché</div><i class="p" style="left:5.56%;width:2.78%"></i><p class="s" style="left:5.56%"><b>Renault</b>Maintenance</p><i class="p" style="left:22.22%;width:2.78%"></i><p class="s" style="left:22.22%"><b>Tunitale</b>Bureau d’études</p><i class="p" style="left:40.28%;width:5.56%"></i><p class="s" style="left:40.28%"><b>Safran SED</b>Amélioration continue</p><i class="p" style="left:62.5%;width:4.17%"></i><p class="s" style="left:62.5%"><b>Safran SED</b>Immersion industrielle</p><i class="p" style="left:79.17%;width:4.17%"></i><p class="s" style="left:79.17%"><b>Maker Skills</b>Systèmes embarqués</p></div>
+ <div><ol class="fo"><li><h3>ESEO, Dijon</h3><p>Semestre d'échange du cycle ingénieur, spécialité industrie 4.0</p><p class="ent">Depuis septembre 2026</p></li><li><h3>ESPRIT, Ariana</h3><p>Cycle ingénieur en électromécanique, option mécatronique</p><p class="ent">Septembre 2024 à juin 2026</p></li><li><h3>ISET de Nabeul</h3><p>Licence appliquée en conception et fabrication mécanique</p><p class="ent">Septembre 2021 à juin 2024</p></li></ol></div>
+</section>
+
+<section class="b" id="experiences" style="padding-top:0">
+ <h2>Expériences : cinq stages, de l'atelier au bureau d'études</h2>
+ <div style="margin-top:32px">
+  <article class="st" id="buzzer"><p>Juin à août 2026</p><div><h3>Ingénieure systèmes embarqués et web</h3><p class="ent">Maker Skills, startup, Tunisie</p><p>Buzzer Game, un jeu de rapidité connecté sur ESP32-C3 : conception, câblage et intégration de l'électronique, développement du site du jeu, puis tests de la liaison entre les deux. <a href="https://github.com/maram21163/Buzzer-game-" target="_blank" rel="noopener">Voir le code du site sur GitHub</a></p>
+   <div class="buz"><div class="v3 sc" style="--c:var(--jaune)" data-s="buzzer"><canvas tabindex="0" role="img" aria-label="Modèle 3D du jeu : trois buzzers reliés à une carte mère."></canvas></div><div class="rg"><p id="b-etat" role="status">Trois joueurs, une carte mère qui désigne le plus rapide. Essayez !</p><button type="button" class="fort" id="b-lancer">Lancer une manche</button><div class="rg" id="b-j"><button type="button" data-j="1">Joueur 1</button><button type="button" data-j="2">Joueur 2</button><button type="button" data-j="3">Joueur 3</button></div></div></div></div></article>
+  <article class="st"><p>Juin à août 2025</p><div><h3>Ingénieure, immersion industrielle</h3><p class="ent">Safran SED, Tunisie</p><p>Intégration à l'équipe et étude du fonctionnement des postes de travail.</p></div></article>
+  <article class="st"><p>Février à mai 2024</p><div><h3>Méthodes et amélioration continue</h3><p class="ent">Safran SED, Tunisie. Stage de fin d'études de licence</p><p>Amélioration du processus d'imprégnation : analyse fonctionnelle, AMDEC, recherche des causes racines (Ishikawa, QQOQCP), puis conception 3D d'une nouvelle solution technique sous SolidWorks.</p></div></article>
+  <article class="st"><p>Janvier à février 2023</p><div><h3>Conceptrice mécanique en bureau d'études</h3><p class="ent">Tunitale, Hammamet, Tunisie</p><p>Chariot transversal mobile : dimensionnement (charges, contraintes, structure, matériaux), modélisation SolidWorks et plans de fabrication.</p></div></article>
+  <article class="st"><p>Janvier à février 2022</p><div><h3>Technicienne de maintenance automobile</h3><p class="ent">Renault, Nabeul, Tunisie</p><p>Entretien des véhicules, remplacement de pièces mécaniques et gestion du stock.</p></div></article>
+ </div>
+</section>
+
+</main>
+
+<footer class="b" id="contact">
+ <h2>Parlons de votre prochain projet</h2>
+ <p class="lead">Je suis à Dijon et disponible 6 mois à partir de février 2027, pour un stage de fin d'études en systèmes embarqués, électronique ou mécatronique : aéronautique, automobile ou industrie 4.0.</p>
+ <a class="mail" href="mailto:maram.sallami@reseau.eseo.fr">maram.sallami@reseau.eseo.fr</a>
+ <div class="rg"><button type="button" id="copier">Copier l’adresse</button><a class="bt" href="https://www.linkedin.com/in/maram-sallami-607785289" target="_blank" rel="noopener">Profil LinkedIn</a><a class="bt" href="https://github.com/maram21163" target="_blank" rel="noopener">Profil GitHub</a></div>
+</footer>
+
+<dialog id="fiche" aria-labelledby="f-titre">
+ <div class="f-haut"><p id="f-cadre"></p><button type="button" id="f-av" aria-label="Projet précédent">Précédent</button><button type="button" id="f-ap" aria-label="Projet suivant">Suivant</button><button type="button" id="f-x">Fermer</button></div>
+ <div id="f-ecran"></div>
+ <div class="f-corps"><div><p class="note" id="f-leg" style="margin-bottom:12px"></p><div id="f-min"></div></div>
+  <h2 id="f-titre"></h2>
+  <div class="f-deux"><div><h3>Objectif</h3><p id="f-obj"></p><h3 style="margin-top:22px">Technologies</h3><ul class="etiq" id="f-tech"></ul></div><div><h3>Fonctions principales</h3><ul class="faits" id="f-fonc"></ul></div></div>
+  <div class="rg"><a class="bt fort" id="f-demo">Voir la démo interactive</a><a class="bt" id="f-git" target="_blank" rel="noopener">Code sur GitHub</a></div></div>
+</dialog>
+
+<noscript><p class="b">Les cartes de projets et les maquettes 3D demandent JavaScript. Les descriptions restent lisibles sur la page.</p></noscript>
+<script>
+for(const [n,t] of [['Alimentation','Alimentation'],['Pression','Pression'],['Operateur','Opérateur']])document.getElementById('arrets').insertAdjacentHTML('beforeend',`<button type="button" data-a="${n}" data-t="${t}" aria-pressed="false">${t}</button>`);
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script defer src="pieces.js"></script>
+<script defer src="scenes.js"></script>
+<script defer src="app.js"></script>
+<script defer src="projets.js"></script>
+</body>
+</html>
