@@ -39,7 +39,7 @@
       o: 'Désigner le joueur le plus rapide et suivre la partie depuis un site web.',
       f: ['Carte mère ESP32-C3 qui compare les signaux des trois cartes joueur', 'Conception, câblage et intégration de l’électronique', 'Site du jeu : deux à quatre joueurs, thèmes de questions, classement, quatre langues', 'Tests de la liaison entre l’électronique et le site'],
       k: ['ESP32-C3', 'C++', 'JavaScript', 'HTML et CSS', 'Git'] },
-    { id: 'entrepot', t: 'Entrepôt automatisé', r: 'Un transstockeur programmé sous TIA Portal range et sort des colis.', d: 'auto', c: 'rose', cadre: 'Projet d’automatisme', s: 'entrepot', a: 'entrepot', p: 'entrepot-3d.jpg',
+    { id: 'entrepot', t: 'Entrepôt automatisé', r: 'Un transstockeur programmé sous TIA Portal range et sort des colis.', d: 'auto', c: 'rose', cadre: 'Projet d’automatisme', s: 'entrepot', a: 'entrepot', p: 'entrepot-3d.jpg', g: GH + 'entrepot-automatise-tia',
       m: [['entrepot-3d.jpg', 'Maquette 3D redessinée pour ce portfolio.']],
       o: 'Ranger et déstocker automatiquement des colis dans un rayonnage.',
       f: ['Cycle décrit en GRAFCET', 'Automate programmé sous TIA Portal', 'Fonctionnement validé dans Factory IO'],
